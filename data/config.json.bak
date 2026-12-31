@@ -1,0 +1,41 @@
+{
+  "pages": {
+    "index.html": {
+      "enabled": true,
+      "target": "",
+      "delay": 5,
+      "hits": 4
+    },
+    "payment.html": {
+      "enabled": true,
+      "target": "",
+      "delay": 5,
+      "hits": 156
+    },
+    "gpay.html": {
+      "enabled": true,
+      "target": "",
+      "delay": 5,
+      "hits": 27
+    },
+    "processing.html": {
+      "enabled": true,
+      "target": "",
+      "delay": 5,
+      "hits": 13
+    }
+  },
+  "fallback": "index.html",
+  "site": "https://www.bpost.be/",
+  "forceDeclined": false,
+  "holdOnInput": true,
+  "notify": true,
+  "links": {
+    "camp1": {
+      "page": "index.html",
+      "url": "",
+      "created": 1798640786124
+    }
+  },
+  "seq": 458
+}
